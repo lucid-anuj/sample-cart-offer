@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+
+<suite name="Cart Offer Automation Suite">
+    <listeners>
+        <listener class-name="com.base.TestListener"/>
+    </listeners>
+
+    <test name="Cart Offer Tests">
+        <classes>
+            <class name="com.tests.CartOfferTest"/>
+        </classes>
+    </test>
+</suite>
