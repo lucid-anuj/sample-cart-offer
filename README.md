@@ -13,4 +13,7 @@ java -jar target/simple-springboot-app-0.0.1-SNAPSHOT.jar
 The server will start at port 9001
 
 # How to run the tests
-./mvnw test  
+./mvnw test -DsuiteXmlFile=testng.xml
+
+# Checking Reports
+In test-ouput folder check ExtentReport.html
